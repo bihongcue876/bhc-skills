@@ -1,0 +1,31 @@
+{
+  "name": "bhc-skills",
+  "owner": {
+    "name": "bihongcue876",
+    "url": "https://github.com/bihongcue876"
+  },
+  "metadata": {
+    "description": "Agent Skills 合辑：Windows Defender 误报修复、技能仓库包装方法论",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "bhc-skills",
+      "source": "./",
+      "description": "Agent Skills 合辑插件，一次安装两个技能：milu-editor-defender-fix（修复迷鹿自动化编辑器被 Defender 误报隔离导致的启动失败与 COM 注册丢失）、skill-repo-packaging（把散落的 SKILL.md 包装成标准可分发技能仓库）。",
+      "version": "1.0.0",
+      "author": {
+        "name": "bihongcue876"
+      },
+      "homepage": "https://github.com/bihongcue876/bhc-skills#readme",
+      "repository": "https://github.com/bihongcue876/bhc-skills",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "skills",
+        "windows-defender",
+        "packaging"
+      ]
+    }
+  ]
+}
