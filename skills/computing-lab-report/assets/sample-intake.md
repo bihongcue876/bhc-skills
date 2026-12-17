@@ -1,0 +1,21 @@
+# 范文说明单 · Sample intake
+
+可直接发报告和评语，以下信息知道多少填多少。一个片段也可以。请先遮去姓名、学号、账号、未公开数据及无权共享的内容。保留文字与图表的相对位置即可。
+
+An excerpt and the marker's comments are enough to start. Fill only the fields that help. Remove names, IDs, account details, restricted data, and material you lack permission to share. Preserve the relationship between the text and its figures.
+
+| 可选信息 / Optional context | 填写 / Response |
+|---|---|
+| 样本代号、课程类型、教学阶段 / Sample alias, subject, level | |
+| 用途和读者 / Purpose and reader | |
+| 题目、原始模板、评分表、篇幅限制 / Brief, template, rubric, length | |
+| 语言及偏好，是否允许第一人称 / Language, voice, first-person policy | |
+| 教师原评语及对应页段 / Exact feedback and location | |
+| 分数及满分，评的是代码、报告还是项目 / Score, scale, and grading target | |
+| 最值得保留与最想改的一段，理由 / A passage to keep or revise, and why | |
+| 哪些事实有实验记录支持 / Which claims have supporting records | |
+| 只用于本次，或允许提炼匿名规则 / Current task only, or permission to distill anonymous guidance | |
+
+同题两稿最便于比较。可标为A、B，说明哪些条件相同，哪些不同。评分未知可留空。若只想借鉴文风，注明“仅作文风参考”。
+
+Two versions of the same assignment offer a useful comparison. Label them A and B, noting what changed and what stayed fixed. Leave unknown scores blank. Mark style-only examples as such.
