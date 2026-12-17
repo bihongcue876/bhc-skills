@@ -13,7 +13,17 @@ Distinguish the blank form, assignment, marking scheme, current draft, exemplars
 | The example uses first person and this assignment specifies an impersonal voice | Keep its way of explaining the experiment. Make an algorithm, variable, measurement, or operation the subject. |
 | A preference conflicts with an explicit submission rule | Identify the precise conflict and offer a compatible arrangement. Ask about material conflicts that remain. Describe which requirements the deliverable meets. |
 
-For example, a form offers just two cells, Design and Verification. The rubric asks for structure, correctness, exception handling, and limitations. Place the data structure and its rationale under Design. Use Verification for a controlled comparison, the state following a rejected input, and one untested condition. The same evidence can be distributed across a six-section form when one is supplied.
+For example, a form offers just two cells, Design and Verification. The rubric asks for structure, correctness, exception handling, and limitations. Place the data structure and its rationale under Design. Use Verification for a controlled comparison, the state following a rejected input, and one untested condition. For the same experiment on a question sheet, answer each question in order and cross-reference existing evidence by question number.
+
+## Apply a plain academic layout
+
+Compare a completed page with the blank form. New content should follow the existing headings naturally. Preserve institutional styling, fixed tables, signature fields, and marker space. Use the following defaults only where the format is open. The short report and observation sheet are optional layout examples with editable fields. Answer brief questions directly when no document is needed.
+
+- **Page and hierarchy.** If no cover is required, begin with the experiment title and essential identification, then start the report. Use size, weight, and modest paragraph spacing for hierarchy. Omit ornamental rules, chapter splash pages, banners, repeated slogans, and oversized gaps.
+- **Text and paragraphs.** Prefer connected prose. Number steps or parallel items when the ordering helps. Reuse existing paragraph styles. Avoid bolding every sentence, pages of bullets, colored keywords, and callout boxes. Use spacing controls instead of repeated blank lines.
+- **Tables and figures.** Add a table when readers need to look up or compare values. Prefer thin rules, a white background, clear headers, and consistent units. Use line patterns, marker shapes, arrows, and direct labels first. Retain meaningful colors with a redundant cue for grayscale readers. Preserve original screenshots and warnings.
+- **Language.** State the input, action, and verified result. Replace promotional language such as “Our exceptional safeguards ensure data integrity” with “The importer rejected the empty ID. A fresh query still returned 18 records” when the query is documented. Keep mechanisms, qualifications, and counterexamples.
+- **Delivery.** Replace confirmed bracketed prompts in a working copy. Preserve array indices, intervals, citation numbers, and required questions. Leave unavailable required fields blank and mention them in the handoff. Check that headings, captions, legends, and measurements remain readable in grayscale.
 
 ## Choose a voice for the audience
 

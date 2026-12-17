@@ -7,6 +7,8 @@ An excerpt and the marker's comments are enough to start. Fill only the fields t
 | 可选信息 / Optional context | 填写 / Response |
 |---|---|
 | 样本代号、课程类型、教学阶段 / Sample alias, subject, level | |
+| 本次课程的空白模板或页面截图、适用学期、不可更改的栏目 / Current form or screenshot, term, and protected fields | |
+| 仅供参考的外校样式、允许简化的范围 / External examples and formatting choices open to simplification | |
 | 用途和读者 / Purpose and reader | |
 | 题目、原始模板、评分表、篇幅限制 / Brief, template, rubric, length | |
 | 语言及偏好，是否允许第一人称 / Language, voice, first-person policy | |

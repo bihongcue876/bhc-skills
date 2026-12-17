@@ -16,13 +16,12 @@ These public leads were selected from indexed titles, abstracts, and excerpts. F
 | [Harvard Blogs · Privacy and Technology](http://blogs.harvard.edu/veronicanutting/category/privacy-and-technology) | 将隐私处理目标、材料范围和不同处理方法放在一起交代。State the privacy criterion, input scope, and techniques compared. | 个人课程作业记录，不能据此推定学校规范或合规结论。A student's coursework, with no authority to establish institutional or legal compliance. |
 | [上海师范大学天华学院人工智能学院 · 实验任务与优秀实验报告展示](https://ai.sthu.edu.cn/2981/list.htm) | 对照题目确定文字、代码、截图的作用。Use the assignment to decide what text, code, and screenshots need to show. | 仅作为中文范例入口。展示页的格式不约束其他课程。A discovery lead for Chinese examples, with course-specific formatting. |
 
-## 课程与表达指南 · Course and writing guidance
+## 表达指南 · Writing guidance
+
+学校与课程要求集中在技能入口所列的“各校模板对照”中。该对照将学校规定、课程模板和可选写作建议分开，便于按本次任务取舍。 / The university comparison linked from the skill entry separates institutional policies, local course forms, and optional writing choices.
 
 | 来源 / Source | 如何使用 / How to apply it |
 |---|---|
-| [同济大学 · 数据结构](https://ci.tongji.edu.cn/45/6f/c29642a279919/page.htm) | 区分结构描述、算法分析、程序实现和报告表达，避免跨课程套用分值。Separate design reasoning, implementation, and writing. Leave marks with the original course. |
-| [中国科学技术大学 · 实验报告写作资料](http://staff.ustc.edu.cn/~ypb/expbook/char_5.pdf) | 在需求说明中明确输入范围、输出形式及测试数据。Link the allowed inputs to the expected output and test design. |
-| [商洛学院 · 数学与计算机应用学院实验报告批阅规范](http://sjy.slxy.edu.cn/info/2076/3510.htm) | 按实验性质区分评阅重点。Tailor review criteria to the type of practical work. |
 | [MIT EECS Communication Lab · Results](https://mitcommlab.mit.edu/eecs/commkit/journal-article-results/) | 结果按论证顺序组织，区分实测及推测。Follow the logic of the findings and qualify speculation. |
 | [MIT EECS Communication Lab · Figure Design](https://mitcommlab.mit.edu/eecs/commkit/figure-design) | 一幅图应支持读者能说清的一项发现，保证文字与证据可读。Design each figure around a legible, supported takeaway. |
 

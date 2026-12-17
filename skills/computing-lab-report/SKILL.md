@@ -1,38 +1,64 @@
 ---
 name: computing-lab-report
-description: "按课程模板和评分表撰写、修改、翻译或审阅计算机类实验报告，比较范文与教师反馈。适用于计科、软件工程、大数据、机器学习、信息安全及相关课程。Use for template-based computing lab reports, practical write-ups, results and discussion, bilingual editing, rubric checks, and comparing report samples in CS, software engineering, data science, machine learning, or information security."
+description: "计算机与信息技术类课程的实验报告撰写、修改、翻译与评阅。按本次课程的任务书、模板和评分要求组织内容，适配不同院校的表格、分节报告、逐题作答和在线表单，保持朴素清晰的文风与版式。Use for lab reports in computing and information technology courses, including template adaptation, plain academic writing, bilingual editing, rubric review, and sample comparison."
 ---
 
-# 计算机类实验报告 · Computing lab reports
+# 计算机与信息技术类课程实验报告 · Lab reports for computing and information technology courses
 
-中文和英文共用一套工作方法。按要求选择成稿语言，未指定时沿用本次模板或原稿语言。仅在需要双语交付时输出两种语言。可离线使用，文内相对路径从本技能目录解析。
+## 工作语言与成稿语言 · Working and delivery languages
 
-Use the requested language, defaulting to the assigned template or current draft. Deliver both languages only for bilingual work. Resolve relative links from this skill directory. The skill works offline.
+由模型根据任务选择合适的工作语言。以下是语言偏好，交付语言以用户和课程的明确要求为准。
+
+- **一般任务优先用中文推理。** 如果专业术语、英文标准、论文或报错用英语更容易准确理解，先用英语理解原意，再回到中文推理、对照证据和组织结论。保留代码、标识符、单位和必要原文。
+- **撰写英文材料时用英文推理。** 直接用英语构思、写作和校读英文部分。中英混合任务按分别交付的部分选择语言，双语稿共用同一组事实和数值，逐项核对语气与结论强度。
+- **区分资料语言和成稿语言。** 仅资料为英文不意味着要交英文报告。成稿未指定时沿用本次模板或原稿语言，再无依据时跟随用户请求。只交付所需语言和内容，保留必要的计算、证据与解释，无需叙述内部思考过程。
+
+Choose a working language to suit the task. Explicit user and course requirements determine the deliverable.
+
+- **Prefer Chinese for reasoning by default.** If a specification, term, paper, or diagnostic is clearer in English, interpret it in English first, then return to Chinese for reasoning, checking the evidence, and organizing conclusions. Preserve code, identifiers, units, and essential source wording.
+- **Use English reasoning for English deliverables.** Plan, draft, and edit English passages directly in English. Choose the working language separately for each requested part. Paired versions share facts and numbers. Check that both convey the same qualifications.
+- **Separate source and output languages.** English sources alone do not set the report language. If unspecified, follow the assigned form or current draft, then the language of the request. Supply the requested material with relevant calculations, evidence, and explanations. Omit private deliberation.
+
+本技能可离线使用。相对路径从技能目录解析。The skill works offline. Resolve relative paths from the skill directory.
 
 ## 中文工作指令
 
+**先判断本次实验要回答什么，再选择写法。** 模型自主选择与题目相称的结构、证据和详略。验证性实验重在预期与实测，设计性实验重在约束与取舍，操作性实验重在关键操作和可验证成果，探究性实验可围绕数据、反例和不确定性展开。混合任务可组合，未列出的任务依题意处理。收到新模板、实测数据或补充要求时，重新检查受影响的判断，保留仍然有效的内容。
+
+**模板优先，新增内容默认朴素。** 直接沿用当次课程原件，保留规定封面、栏目、题注和样式。自由部分以白底、黑字、普通段落、细线表格和清楚的线图为主。用标题层级和段距组织页面，默认不加装饰封面、彩色横幅、图标、卡片、渐变或口号。不得为简化版面删减必填项、关键数据和必要图表。模板规定的颜色、校徽及原始截图照常保留。
+
+**不预设统一模板。** 先辨明本次交付形式。分节稿沿用原目录，表格式逐格填，问答式按题号答，平台表单遵守字段与字数，实验笔记本保留代码、输出和解释的位置。不同院校、同校不同课程、同课不同实验都可能使用不同模板。比较或选型时查阅[各校模板对照](references/templates.md)，任何示例均无默认优先权。确无指定格式时，根据任务选择最短且完整的表达，说明所用假设。不要自动补封面、固定章节、图表数量、环境配置或自评。
+
 **先认清任务。** 确定用户需要完整报告、局部修改、翻译、评阅还是范文对照。只问材料里找不到、又会改变结果的问题。只有编程、排错或概念讲解需求时，直接处理该需求。用户只要求评阅时，列出有依据的问题，保持原件不变。
 
-1. **采用本次模板。** 读题目、评分表、提交说明和原始模板，包括表格单元格、附注、题注及页数限制。分别识别必填要求、个人偏好和可借鉴的范例。用模板决定内容放在哪里，用评分表决定每项要证明什么。冲突能兼容时合并处理，实质冲突要说明并询问。没有模板时可按任务选用简短结构，注明假设，不自称校方格式。
+1. **确定填写位置。** 核对课程、实验题目、学期与模板用途，逐项读表格单元格、附注、提交格式和篇幅限制。用模板决定内容放在哪里，用评分表决定要证明什么。先将每项要求放入已有栏目，避免把不同学校的目录拼在一起。实质冲突无法兼容时说明并询问。
 2. **核对证据。** 将每项重要主张对应到本次代码、原始记录、截图、数据或用户陈述。区分参考实现、本人实现、预期输出和实测结果。源码说明逻辑，实测记录支撑运行事实。发现矛盾就标出位置，能复算则复算。缺数据时先完成有依据的部分，将缺项单列，必要时交付明确标注的草稿。不得虚构分数、故障、实验经历或引文。
 3. **按读者选文风。** 参考用户提供的理想样文，提取人称、句长、解释深度、术语密度和图文比例。默认用简洁、具体的书面语。需要反思、团队叙述或英文主动语态时可以调整人称。字号、章节数、环境版本、篇幅和插图数量由课程与任务决定。
-4. **围绕问题写结果。** 选择能区分不同算法或验证不同解释的输入，写清条件、关键观测、原因和结论边界。调试材料可压成一段现象、原因、修正、复测和启示。异常测试写实际反馈、状态是否改变和恢复后的结果。没有发生故障时可写已执行的验证。若图能省去重复说明，用过程图解释变化，用原始输出证明运行，两者按需选用。
+4. **围绕问题写结果。** 选用能回答题目的证据，例如实际作品、测量数据、计算、观察记录、对照输入或用户任务。按需说明条件、关键发现、原因和边界。遇到真实故障可写现象、原因、修正、复测和启示。异常测试可说明实际反馈、状态变化与恢复。任务不涉及程序、调试或测试时不强加相关段落。
 5. **交付前核查。** 复算关键数值，核对单位、样本量、图号、引用、版本和必填项。编辑原模板时保留用户填写内容，默认另存。能渲染时逐页看最终文件。未验证的版式或结果需明示。正文只放读者需要的内容，另附简短的缺项或核对说明。遵守课程关于合作、引用、AI辅助与披露的要求。不得代为提交或向外发送私人样本。
 
 ## English operating instructions
 
+**Identify the experimental question before choosing a form.** Select structure, evidence, and depth to suit the brief. Verification may compare expectations and observations. Design work may focus on constraints and trade-offs. A practical exercise may document key actions and a checkable artifact. An investigation may examine data, counterexamples, and uncertainty. Combine approaches or devise another when appropriate. If the template, evidence, or requirements change, revisit affected judgments and retain useful work.
+
+**Use the assigned form and keep additions plain.** Preserve the required cover, fields, captions, and styles. For discretionary content, prefer black text on white, ordinary paragraphs, thin table rules, and clear line drawings. Use headings and spacing for hierarchy. Omit decorative covers, banners, icons, cards, gradients, and slogans by default. Keep required evidence, figures, institutional colors and marks, and original screenshots intact.
+
+**There is no universal template.** Identify the actual deliverable. Follow assigned headings, fill given cells, answer questions by number, honor online field limits, or retain the order of code, output, and discussion in a notebook. Forms can differ across institutions, courses, and individual labs. Consult the [university comparison](references/templates.md) when choosing or comparing forms. No example takes precedence by default. For open assignments, choose a concise, complete format and state the assumption. Do not automatically add a cover, a standard section list, a quota of figures, an environment section, or a reflection.
+
 **Identify the job.** Distinguish drafting, targeted revision, translation, review, and comparison of exemplars. Ask only for unresolved facts that affect the result. Handle requests for code, debugging, or theory alone directly. For a review, give evidence and locations and leave the source file intact.
 
-1. **Adopt the assigned template.** Read the brief, rubric, submission rules, and actual template, including fields, table cells, notes, captions, and limits. Separate requirements, preferences, and examples. Let the template determine placement and the rubric determine what needs support. Fit compatible requests together. Surface consequential conflicts and ask for a decision. If no template exists, choose a proportionate structure and identify the assumption.
+1. **Locate each response.** Match the course, experiment, term, and purpose of the form. Inspect cells, notes, format rules, and length limits. Let the template determine placement and the rubric determine what needs evidence. Map requirements to existing fields before adding headings. Keep other schools' outlines separate. Ask about consequential conflicts only if they cannot be reconciled.
 2. **Trace the evidence.** Link significant claims to this experiment's code, records, figures, dataset, or user testimony. Separate reference work, student work, predictions, and observations. Code explains behavior. Run records establish observed outcomes. Flag contradictions and recompute where possible. Draft the supported portions first and list gaps separately. Clearly label incomplete drafts. Never invent grades, incidents, experiences, or citations.
 3. **Choose a voice for the reader.** Infer person, sentence rhythm, level of explanation, terminology, and balance of prose and figures from suitable examples. Use direct, precise prose by default. Reflection, team reports, and active English prose may call for different choices of voice. The assignment determines typography, sections, environment details, length, and figures.
-4. **Write around a question.** Use a discriminating case or controlled comparison to connect conditions, observations, explanation, and scope. A debugging paragraph can cover symptom, cause, change, retest, and implication. For invalid inputs, give actual feedback, state changes, and recovery. Describe verified checks when no incident occurred. A process diagram can explain a change, while captured output documents a run. Use the evidence the reader needs.
+4. **Write around a question.** Choose evidence such as an artifact, measurement, calculation, observation, controlled comparison, or user task. Connect conditions, findings, explanation, and scope as needed. A real incident can support a paragraph about the symptom, cause, change, retest, and implication. Invalid inputs may warrant feedback, state changes, and recovery. Omit irrelevant programming, debugging, or testing sections.
 5. **Check the final artifact.** Recompute critical quantities. Check units, sample sizes, captions, references, revisions, and required fields. Preserve supplied content, working on a copy by default. Render and inspect every final page where possible. Disclose any unverified layout or findings. Keep review notes and missing items outside the submitted prose. Observe course rules for collaboration, attribution, AI assistance, and disclosure. Do not submit coursework or transmit private samples externally.
 
 ## 按需读取 · Read selectively
 
 | 任务 / Task | 中文 | English |
 |---|---|---|
+| 可选Word例子，简短分节 / Optional Word example, short narrative | [中文短报告](assets/plain-report-zh.docx) | [Short report](assets/plain-report-en.docx) |
+| 可选Word例子，逐项记录 / Optional Word example, observation sheet | [中文记录表](assets/record-form-zh.docx) | [Observation sheet](assets/record-form-en.docx) |
 | 模板、行文、压缩与翻译 / Template, prose, concision, translation | [写作指南](references/writing-zh.md) | [Writing guide](references/writing-en.md) |
 | 按学科选证据 / Select evidence by discipline | [学科指南](references/fields-zh.md) | [Discipline guide](references/fields-en.md) |
 | 修改示例 / Worked revisions | [中英对照片段](references/examples.md) | [Paired examples](references/examples.md) |

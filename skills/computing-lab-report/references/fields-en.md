@@ -1,6 +1,8 @@
 # Select evidence by experimental question
 
-Identify the property under test. Choose only the evidence needed to support the conclusion. Combine disciplines when appropriate. When measurements are missing, separate a proposed check from the conclusion already supported. These options do not prescribe headings.
+Choose evidence for the assigned question and deliverable. Combine, skip, or extend these examples as needed. They do not prescribe sections, experiments, or figures. Where material is missing, separate supported conclusions from any proposed follow-up.
+
+**For an unfamiliar exercise**, follow the verb in the prompt. Reproduction calls for checkable steps and results. Comparison needs shared conditions and differences. Design calls for constraints and choices. Explanation connects observations to a mechanism. An artifact may need only the file and its acceptance evidence. Answer a single question directly.
 
 ## 1. Computer science, algorithms, and data structures
 
@@ -37,6 +39,16 @@ Identify the property under test. Choose only the evidence needed to support the
 - State authorized scope, data provenance, protection goal, and decision criteria. Work from course-provided redacted evidence or synthetic data. Use benign integrity checks, privacy summaries, or compliance records to explain the outcome.
 - For example, compare category counts before and after redaction and summarize any categories still requiring manual review. Removing names alone cannot establish anonymity. State the observed scope and unresolved risks.
 - Inspect figures and appendices for account identifiers, personal information, keys, internal addresses, and sensitive logs. Retain the minimum needed for the conclusion. Exclude reusable attack procedures and details of real targets.
+
+## 7. IT fundamentals, productivity tools, and digital media
+
+- For spreadsheets and data preparation, check formula references, filters, counts, spot calculations, or saved results. A filtered view alone cannot establish that the underlying records were deleted.
+- For web pages, visualizations, images, audiovisual material, or document production, compare the artifact with the assigned functions, material permissions, relevant settings, and exported result. State the scope of any readability, accessibility, or compatibility check. An artifact alone cannot establish how it was created.
+
+## 8. Hardware, digital logic, and instrumentation
+
+- Select a schematic, state table, waveform, reading, or calibration record as needed. Define signals, sampling conditions, measurement ranges, and units. Distinguish simulation, ideal calculation, and observed values.
+- Quantify deviations from predictions. Retain alternative explanations where measurement error remains plausible. Include relevant equipment settings, connections, and conditions without imposing unrelated code listings or software debugging sections.
 
 ## Match the verb to the evidence
 
