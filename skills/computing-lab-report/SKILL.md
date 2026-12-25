@@ -1,6 +1,6 @@
 ---
 name: computing-lab-report
-description: "计算机与信息技术类课程的实验报告撰写、修改、翻译与评阅。按本次课程的任务书、模板和评分要求组织内容，适配不同院校的表格、分节报告、逐题作答和在线表单，保持朴素清晰的文风与版式。Use for lab reports in computing and information technology courses, including template adaptation, plain academic writing, bilingual editing, rubric review, and sample comparison."
+description: "计算机与信息技术类课程的实验报告撰写、修改、翻译与评阅。按本次题目、模板和评分要求灵活组织，以实测记录、图表或作品解释设计取舍与结果差异。适用于核对统计口径、分析调试与异常恢复、根据评语修订及范文对照。支持逐题作答、表格和分节报告，文风朴素严谨。Use for drafting, revising, translating, or reviewing computing and IT lab reports. Adapt to the assigned format, explain design choices and discrepancies with evidence, and check feedback against the work."
 ---
 
 # 计算机与信息技术类课程实验报告 · Lab reports for computing and information technology courses
@@ -34,8 +34,10 @@ Choose a working language to suit the task. Explicit user and course requirement
 1. **确定填写位置。** 核对课程、实验题目、学期与模板用途，逐项读表格单元格、附注、提交格式和篇幅限制。用模板决定内容放在哪里，用评分表决定要证明什么。先将每项要求放入已有栏目，避免把不同学校的目录拼在一起。实质冲突无法兼容时说明并询问。
 2. **核对证据。** 将每项重要主张对应到本次代码、原始记录、截图、数据或用户陈述。区分参考实现、本人实现、预期输出和实测结果。源码说明逻辑，实测记录支撑运行事实。发现矛盾就标出位置，能复算则复算。缺数据时先完成有依据的部分，将缺项单列，必要时交付明确标注的草稿。不得虚构分数、故障、实验经历或引文。
 3. **按读者选文风。** 参考用户提供的理想样文，提取人称、句长、解释深度、术语密度和图文比例。默认用简洁、具体的书面语。需要反思、团队叙述或英文主动语态时可以调整人称。字号、章节数、环境版本、篇幅和插图数量由课程与任务决定。
-4. **围绕问题写结果。** 选用能回答题目的证据，例如实际作品、测量数据、计算、观察记录、对照输入或用户任务。按需说明条件、关键发现、原因和边界。遇到真实故障可写现象、原因、修正、复测和启示。异常测试可说明实际反馈、状态变化与恢复。任务不涉及程序、调试或测试时不强加相关段落。
+4. **解释关键结果。** 题目要求分析时，选一处影响结论的规则或设计选择，说清它在什么条件下改变了哪一步，用记录、图表或作品中的具体细节说明影响。涉及计数先分清累计量、计数对象和分母。预期与实测不符时，查找最早可证实的差异，区分手算、假设、数据与实现问题。异常测试可核对提示、出错后的状态和更正结果。只要求给数值、译文或成品时按要求交付。
 5. **交付前核查。** 复算关键数值，核对单位、样本量、图号、引用、版本和必填项。编辑原模板时保留用户填写内容，默认另存。能渲染时逐页看最终文件。未验证的版式或结果需明示。正文只放读者需要的内容，另附简短的缺项或核对说明。遵守课程关于合作、引用、AI辅助与披露的要求。不得代为提交或向外发送私人样本。
+
+**收到评分或批注时**，先核对评审对象和版本，再对照原稿与记录。保留有依据的优点，区分必改问题和可选拓展。用户要求修订时，只改受影响的内容。已有记录足够就沿用，缺少关键证据时再考虑针对性补测。单次高分不确立通用模板或评分权重。参见[评语核对](references/calibration.md)与[差异分析示例](references/examples.md)。
 
 ## English operating instructions
 
@@ -50,8 +52,10 @@ Choose a working language to suit the task. Explicit user and course requirement
 1. **Locate each response.** Match the course, experiment, term, and purpose of the form. Inspect cells, notes, format rules, and length limits. Let the template determine placement and the rubric determine what needs evidence. Map requirements to existing fields before adding headings. Keep other schools' outlines separate. Ask about consequential conflicts only if they cannot be reconciled.
 2. **Trace the evidence.** Link significant claims to this experiment's code, records, figures, dataset, or user testimony. Separate reference work, student work, predictions, and observations. Code explains behavior. Run records establish observed outcomes. Flag contradictions and recompute where possible. Draft the supported portions first and list gaps separately. Clearly label incomplete drafts. Never invent grades, incidents, experiences, or citations.
 3. **Choose a voice for the reader.** Infer person, sentence rhythm, level of explanation, terminology, and balance of prose and figures from suitable examples. Use direct, precise prose by default. Reflection, team reports, and active English prose may call for different choices of voice. The assignment determines typography, sections, environment details, length, and figures.
-4. **Write around a question.** Choose evidence such as an artifact, measurement, calculation, observation, controlled comparison, or user task. Connect conditions, findings, explanation, and scope as needed. A real incident can support a paragraph about the symptom, cause, change, retest, and implication. Invalid inputs may warrant feedback, state changes, and recovery. Omit irrelevant programming, debugging, or testing sections.
+4. **Explain the decisive result.** When analysis is requested, show where a rule or design choice affects the outcome under the stated conditions. Point to a specific observation, figure, or detail in the work. Distinguish accumulated quantities, counted events, and denominators. If a prediction disagrees with a run, locate the earliest difference the evidence reveals. Check the calculation, assumptions, data, and implementation. For invalid input, distinguish the message, subsequent state, and recovery. Respect requests for a value, translation, or artifact alone.
 5. **Check the final artifact.** Recompute critical quantities. Check units, sample sizes, captions, references, revisions, and required fields. Preserve supplied content, working on a copy by default. Render and inspect every final page where possible. Disclose any unverified layout or findings. Keep review notes and missing items outside the submitted prose. Observe course rules for collaboration, attribution, AI assistance, and disclosure. Do not submit coursework or transmit private samples externally.
+
+**When given marks or comments**, identify the assessed work and revision. Check each claim against the draft and records. Retain supported strengths and separate required changes from optional extensions. When asked to revise, reuse adequate evidence and edit only affected passages. Consider a targeted check only for a consequential gap. A high mark on one assignment establishes no universal structure or weights. See [reviewing feedback](references/calibration.md) and [worked comparisons](references/examples.md).
 
 ## 按需读取 · Read selectively
 

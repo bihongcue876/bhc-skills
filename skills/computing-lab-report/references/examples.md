@@ -74,3 +74,23 @@ release     |    A  40         |          free  60          |
 **图注 / Caption**　分配与回收前后的连续空间。区间采用左闭右开记法。B占用`[40,60)`，释放后与相邻的`[60,100)`合并为`[40,100)`。 / Contiguous space before allocation and after release. Intervals are half-open. Releasing B joins `[40,60)` and `[60,100)` into `[40,100)`.
 
 这是示意草图。成图时按统一比例绘制，配合真实运行记录，正文只解释为什么能合并。 / This is a sketch. Use one scale in the final figure, anchor it to actual observations, and reserve the prose for why the merge is valid.
+
+## H. 手算与记录不符 · Reconciling a calculation with a trace
+
+**题设 / Given**　磁头从40向大号移动，记录为`40 → 70 → 10`和`40 → 70 → 90 → 10`。只有70和10处有请求，手算两条路径均为90。 / The head starts at 40 and moves toward higher numbers. The traces are `40 → 70 → 10` and `40 → 70 → 90 → 10`. Only tracks 70 and 10 have requests. A hand calculation gave 90 for both paths.
+
+**改写**　两种方法先服务70，再服务10。LOOK在70折返，移动30＋60＝90个磁道。SCAN还需服务反方向的请求，先从70移至端点90，再回到10，共移动30＋20＋80＝130个磁道。手算漏计了70到90之间的往返路程。端点没有请求，故SCAN的平均寻道长度为130÷2＝65磁道/次。
+
+**Revision**　Both methods serve track 70 before track 10. LOOK reverses at 70 and travels 30 + 60 = 90 tracks. With a request pending in the opposite direction, SCAN continues to the endpoint at 90 before returning to 10. It travels 30 + 20 + 80 = 130 tracks. The hand calculation omitted the round trip between 70 and 90. No request was served at the endpoint, so SCAN averages 130 / 2 = 65 tracks per request.
+
+**适用边界 / Scope**　若仅将端点改为70，按规则推算两者应均为90。没有复测记录时保留“应”。只见两个总量时，不能写成观察过折返点或修复过程序。 / Moving the endpoint to 70 predicts 90 tracks for both methods. Keep this as a prediction until a run confirms it. Two totals alone establish neither an observed turn nor a code fix.
+
+## I. 评语与原始证据冲突 · Checking a reviewer’s interpretation
+
+**材料 / Given**　数据库练习中，连接前有12张订单，关联明细后返回15行，订单号去重后为12个。评语称“新增3张订单”，另建议制作看板。题目只问行数为何改变。 / A database task starts with 12 orders. A join with line items returns 15 rows containing 12 distinct order IDs. Feedback claims that three orders were created and suggests a dashboard. The question asks only why the row count changed.
+
+**改写**　关联明细后，同一订单号可对应多行。结果中的15行只含12个不同订单号，多出的3行反映了重复出现的订单号，不能据此认定新增了订单。
+
+**Revision**　An order can match several line items. The 15 joined rows contain 12 distinct order IDs. The three additional rows reflect repeated IDs and provide no evidence that new orders were created.
+
+**取舍 / Scope**　只回答行数变化。未按订单分组核对时，不指认具体哪几张订单有多条明细。看板属于可选建议。 / Keep the answer focused on row counts. Identifying the orders with multiple items requires per-order counts. The dashboard remains optional.

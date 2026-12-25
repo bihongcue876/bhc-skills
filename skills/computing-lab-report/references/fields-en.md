@@ -8,18 +8,21 @@ Choose evidence for the assigned question and deliverable. Combine, skip, or ext
 
 - Define input constraints, representation, and a key invariant. Use an intermediate state to explain how the algorithm preserves it. For complexity, define the input size and case. Distinguish an analytical bound from measured runtime.
 - Pick an input that separates competing implementations. Explain duplicate values, tie-breaking, empty inputs, boundaries, and failure behavior where relevant. Check order and final state.
-- Use a short trace or before-and-after table. Equal totals can conceal different processing orders. A single verified input supports a claim about that input.
+- Mark the decisive branch in a short trace. If available, show a condition under which the difference disappears. The same order can incur different costs, and equal totals can conceal different orders. A single verified input supports a claim about that input.
+- Explain what the design preserves, such as duplicate keys or the ability to remove one occurrence. For accumulation, check individual bounds, the total, and intermediate types. For n terms in the range 0 to M, the sum is at most n × M. A narrow multiplication can overflow before assignment to a wider variable.
 
 ## 2. Operating systems, networks, and performance
 
 - Identify a simulation, replay, or live measurement. State initial conditions, units, workload, timing boundaries, concurrency, and relevant resources. Simulated steps alone cannot establish latency in milliseconds.
 - Hold task, data, and timing boundaries constant. Document actual warm-up, repetitions, variation, and outlier treatment. Show raw values for small samples. Give denominators and sample counts for throughput or latency percentiles.
 - Choose a memory layout, request trace, timing diagram, or performance curve. Speedup equals baseline elapsed time divided by new elapsed time for the same work. When several factors changed, limit any claim attributing the difference to one optimization.
+- Distinguish resource use from completed work. A trip to a turnaround point can add travel without serving a request. Retries can add traffic without additional deliveries. Label an event index as a step. Claims about waiting time need a timing definition and records of arrival and service start.
 
 ## 3. Software engineering, testing, and human–computer interaction
 
 - Start from a testable requirement. State the acceptance condition, prior state, action, observable result, and verdict. Check whether critical state was saved, rolled back, or preserved. A confirmation message establishes only what the interface displayed.
 - For a defect, connect reproducible conditions, expected and observed behavior, the reason for the fix, a matched retest, and any neighboring regression cases. Distinguish unit, integration, and acceptance testing.
+- Choose normal, valid boundary, and invalid cases according to risk. A valid field paired with an invalid one can reveal a partial update. Inspect the state and retry with corrected input when appropriate. For automated checks, give the source of expected values, what was checked, and how cases were counted. Distinguish a fault deliberately introduced in a test copy from a defect in the submitted version.
 - Consider a requirements-to-test table, state diagram, or user task flow. For usability studies, specify participant count, completion criteria, timing, consent, and de-identification. Limit claims to the population and tasks observed.
 
 ## 4. Big data, databases, and distributed processing

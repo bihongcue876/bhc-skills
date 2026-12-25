@@ -20,6 +20,10 @@
 
 ### 从评语到可维护的规则
 
+处理教师或自动评语时，先找到批注对应的原句、图或记录，再决定是否采用。评语把步骤称为时间、把手算误差称为程序故障时，按可核实的材料纠正。保留具体的肯定意见，例如“分支条件能解释两组结果”。单次得分不能证明某个写法带来了多少分。
+
+区分评阅对象和轮次。若需交代修改经过，可简述原问题、实际改动、同条件复查和仍有的限制。代码复评与报告评分分别记录。扩展功能只有在题目要求或用户明确采纳时才纳入当前任务。评语已肯定且证据充分的部分无需重测或重写。
+
 建议输出“值得保留的写法、具体问题与影响、对照片段、适用条件与例外”。改写前后使用相同的事实。如果报告缺少证据，给出受限表述和补测建议，不把增强版的假设写成实测。
 
 甲的图展示起点和终点，乙增加了导致两条路径不同的折返点。若题目要求解释路径差异，乙能支持这一点。若任务只要求给出最终总量，甲可能更节省篇幅。可提炼为“结果相同但机制不同且机制关系到结论时，标注决定分歧的中间状态”。不能泛化为“每次都必须加一张图”。
@@ -45,6 +49,10 @@
 | Scope | Which lessons depend on the subject, task, audience, language, or marker? |
 
 ### Turn feedback into maintainable guidance
+
+Match each instructor or automated comment to the passage, figure, or record it concerns. Resolve misreadings against the evidence, such as a step index described as time or a calculation error attributed to the code. Retain specific strengths, such as a branch condition that explains both outcomes. A single score cannot isolate the benefit of an editorial choice.
+
+Identify what was assessed and when. If a change history is relevant, summarize the issue, actual change, matched check, and remaining limitation. Track a code reassessment separately from the report grade. Include an extension in the current scope only when the brief requires it or the user adopts it. Reuse well-supported sections without repeating tests or rewriting them solely because feedback arrived.
 
 Identify a strength worth retaining, a local problem and its effect, a matched revision, and conditions or exceptions. Preserve the same facts across revisions. Where evidence is missing, provide narrower wording and a proposed check.
 

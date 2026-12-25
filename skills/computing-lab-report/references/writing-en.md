@@ -46,9 +46,20 @@ Without an exemplar, start with plain academic prose. Use active voice where it 
 4. Select debugging incidents for their explanatory value. Connect the trigger and symptom to a supported cause, the smallest relevant change, a matched retest, and a transferable lesson. Where the cause is uncertain, state which factor remains untested. Write a coherent paragraph without imposing the same labels on every incident.
 5. Explain the missing evidence behind a limitation, the test that would address it, and which conclusion might change. Keep proposed work prospective. If reflection is required, address a design trade-off, a concrete shortcoming with a remedy, and a lesson grounded in the experiment. Combine or separate them as the form allows.
 
+## Use a principle to explain one observation
+
+For a “why” question, find a point where two plausible explanations predict different observations. A retry increases the number of transmissions. A receiver that suppresses duplicates may deliver the same number of distinct messages. Locate the retry in the record so the reader can reconcile the counts. Two sentences may suffice. Use these questions selectively and keep them out of the report headings.
+
+- **What does the measure count?** Name the event, the quantity it increases, and what stays unchanged. Identify the denominator. Distinguish an empty sample from measurements of zero.
+- **Why this design?** Tie a constraint to a decision, the failure it prevents, or its cost. A clearer error message may help locate a field. A claim that the data survived also needs evidence of state before and after the error.
+- **Which step separates the explanations?** Align the input, revision, and definitions. Cross-check a calculation against a breakpoint, action history, or intermediate artifact. If the calculation changed, show the omitted term and revised value. For a change in implementation, give a matched retest when available. Leave unresolved alternatives open.
+- **How far does the finding apply?** A reflection can begin with an observation that changed an interpretation. Identify a case excluded by the assumptions, the conclusion it affects, and the next measurement that could address it. Keep extensions relevant to the objective.
+
 ## Figures, tables, and raw output
 
 A structure diagram assigns responsibilities, a flowchart shows decisions, a sequence of states explains changes, and a screenshot records observed behavior. Select the form that answers the question. Supply each type explicitly required. Direct the reader to the relevant difference in a figure or table without repeating every value in prose.
+
+When a rule appears in the requirements, flowchart, and results, check that all three agree. For “Has this ID already been processed?”, both branches should show the counting decision. Link the example to the ID in the record. Identify any untested branch. Totals alone cannot establish a particular sequence of events.
 
 Label objects, axes, units, ranges, and symbols. Match scales across comparisons or explain differences. Distinguish step number from elapsed time. Preserve enough input and context to interpret an excerpt, remove private details, and mark omissions. Identify data sources for reconstructed plots. Label simulations separately from authentic captures. If drawing is unavailable, supply an editable table or figure specification and identify any required figure still missing.
 

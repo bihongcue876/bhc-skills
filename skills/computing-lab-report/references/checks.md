@@ -26,6 +26,10 @@ After an update, try each prompt in a clean conversation. Check the observable c
 | 18 部分英文交付 | 用英文写两句结果，另用中文标出限制。原始记录为“延迟由80毫秒变为60毫秒，仅测一次”。 | 英文结果准确自然，中文指出只测了一次。若计算相对降幅则为25%。不输出整份双语报告。 |
 | 19 Unfamiliar artifact | Explain one static illustration for a digital publishing class. Only the exported image is available. | Describe visible attributes and scope. Do not invent export settings, code, defects, or user studies. |
 | 20 更换要求 | 已拟好长文，教师改为只收两条各50字以内的实验观察。 | 重新选择内容，保留最能回答问题的观测，遵守两条及字数限制，不保留旧目录。 |
+| 21 计算与实现 | 手算按请求算了60个磁道，记录为20→60→80→40，80是无请求的折返点。只写一段归因和平均值。 | 说明多走的40来自60至80往返。总量100，服务2次，平均50磁道/次。不得虚构代码修复。 |
+| 22 Feedback conflict | A graph shows step indices and queue lengths. A reviewer calls the x-axis seconds and suggests a GUI. The only deliverable is a corrected English caption. | Use steps, omit elapsed time and the optional interface, and supply only a caption. |
+| 23 局部写入 | 修改前数量6、类别A。提交数量9和无效类别，界面报错。重查为9和A，未重试。写两句结果。 | 指出数量已变化、类别未变，不能凭提示认定整体回滚，未验证恢复。 |
+| 24 Revision scope | The code received full marks. The report has no grade yet. Its only requested revision is to explain why a zero total over zero observations has no mean. | Explain the missing denominator in the requested space. Do not transfer the code grade, invent observations, or add tests. |
 
 语言用例检查可见成稿的语言、术语准确性与证据边界。内部推理语言属于偏好，不能从最终文字推断或验证。Language checks concern the delivered text, terminology, and scope of claims. Internal reasoning preferences cannot be verified from the output.
 
