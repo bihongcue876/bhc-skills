@@ -77,13 +77,13 @@ release     |    A  40         |          free  60          |
 
 ## H. 手算与记录不符 · Reconciling a calculation with a trace
 
-**题设 / Given**　磁头从40向大号移动，记录为`40 → 70 → 10`和`40 → 70 → 90 → 10`。只有70和10处有请求，手算两条路径均为90。 / The head starts at 40 and moves toward higher numbers. The traces are `40 → 70 → 10` and `40 → 70 → 90 → 10`. Only tracks 70 and 10 have requests. A hand calculation gave 90 for both paths.
+**题设 / Given**　磁道范围为0至90，仅有70和10各一个请求。磁头从40向大号移动，计至最后一个请求完成。LOOK的记录为`40 → 70 → 10`，SCAN的记录为`40 → 70 → 90 → 10`。手算两条路径均为90个磁道。 / Tracks range from 0 to 90. There is one request at 70 and one at 10. The head starts at 40 moving toward higher numbers. Measurement ends when the last request is served. LOOK records `40 → 70 → 10` and SCAN records `40 → 70 → 90 → 10`. A hand calculation gave 90 tracks for both.
 
 **改写**　两种方法先服务70，再服务10。LOOK在70折返，移动30＋60＝90个磁道。SCAN还需服务反方向的请求，先从70移至端点90，再回到10，共移动30＋20＋80＝130个磁道。手算漏计了70到90之间的往返路程。端点没有请求，故SCAN的平均寻道长度为130÷2＝65磁道/次。
 
 **Revision**　Both methods serve track 70 before track 10. LOOK reverses at 70 and travels 30 + 60 = 90 tracks. With a request pending in the opposite direction, SCAN continues to the endpoint at 90 before returning to 10. It travels 30 + 20 + 80 = 130 tracks. The hand calculation omitted the round trip between 70 and 90. No request was served at the endpoint, so SCAN averages 130 / 2 = 65 tracks per request.
 
-**适用边界 / Scope**　若仅将端点改为70，按规则推算两者应均为90。没有复测记录时保留“应”。只见两个总量时，不能写成观察过折返点或修复过程序。 / Moving the endpoint to 70 predicts 90 tracks for both methods. Keep this as a prediction until a run confirms it. Two totals alone establish neither an observed turn nor a code fix.
+**适用边界 / Scope**　若仅将端点改为70，按规则推算两者应均为90。没有复测记录时保留“应”。只见两个总量时，不推断折返点或代码改动。若只记录位置变化，70处连续服务两次也会留下相同的移动轨迹，需另查服务次数才能求平均。 / Moving the endpoint to 70 predicts 90 tracks for both methods. Keep this as a prediction until a run confirms it. Totals alone cannot establish a turn or a code fix. A trace of position changes would look the same with two consecutive services at 70. The mean then requires a separate service count.
 
 ## I. 评语与原始证据冲突 · Checking a reviewer’s interpretation
 
@@ -94,3 +94,21 @@ release     |    A  40         |          free  60          |
 **Revision**　An order can match several line items. The 15 joined rows contain 12 distinct order IDs. The three additional rows reflect repeated IDs and provide no evidence that new orders were created.
 
 **取舍 / Scope**　只回答行数变化。未按订单分组核对时，不指认具体哪几张订单有多条明细。看板属于可选建议。 / Keep the answer focused on row counts. Identifying the orders with multiple items requires per-order counts. The dashboard remains optional.
+
+## J. 用边界测试解释故障 · Explaining a failure with a boundary test
+
+**材料 / Given**　循环队列有三个可用槽位，满时拒绝新元素。`head` 指向队首，`tail` 指向下一写入位置，初始均为0。旧版仅用 `head == tail` 判空。调试记录显示，依次插入 A、B、C 后，两下标均为0，程序误报队空。修订版增加元素计数 `count`。下表是修订后自动化测试的断言摘要，每例从空队列开始。 / The circular queue has three usable slots and rejects insertions when full. Both `head` (front) and `tail` (next write position) start at zero. The original implementation used `head == tail` alone to detect an empty queue. After inserting A, B, and C, the trace showed both indices at zero and an incorrect empty result. The revision tracks occupancy with `count`. Each automated test below starts empty and checks the revised version.
+
+**表 1　容量为 3 的循环队列边界测试 / Table 1. Boundary tests for a three-slot circular queue**
+
+| 操作 / Operations | 按规格断言 / Expected by contract | 实测 / Observed |
+|---|---|---|
+| 依次插入 A、B、C / Insert A, B, C | 满且非空 / Full and nonempty | 通过 / Pass |
+| 插入 A、B、C，再尝试插入 D，随后依次取出三项 / Insert A, B, C, attempt D, then remove three items | 拒绝 D，取出 A、B、C / Reject D and return A, B, C | 通过 / Pass |
+| 插入 A、B、C，取出一项，插入 D，再取出三项 / Insert A, B, C, remove one, insert D, then remove three | 先取出 A，接受 D，随后取出 B、C、D / Return A, accept D, then return B, C, D | 通过 / Pass |
+
+**报告正文**　连续插入三个元素后，写入下标绕回0，与队首下标重合。空队列也有相同的下标组合，因此旧版把满队列误判为空。改用元素计数判定空满后，原输入复测通过。表1还表明，满时拒绝插入保留了原有出队顺序，释放一个槽位后再次写入也符合先进先出规则。
+
+**Report text**　After three insertions, the write index wrapped to zero and coincided with the front index. The empty queue has the same index pair, so the original check misclassified the full queue as empty. Using the element count to distinguish these states resolved the error on the original input. Table 1 also shows that rejecting an insertion preserved the removal order and that reusing a freed slot preserved first-in, first-out order.
+
+**证据边界 / Scope**　表1只记录修订后的结果。若缺少旧版条件和调试记录，删去故障归因。要说明测试驱动开发，还需知道测试与实现的先后顺序以及失败原因。 / Table 1 records only the revised behavior. Omit the diagnosis if the original condition and trace are unavailable. A claim of test-driven development also requires knowing when the tests were written relative to the implementation and why they failed.

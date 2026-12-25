@@ -11,13 +11,13 @@ An excerpt and the marker's comments are enough to start. Fill only the fields t
 | 仅供参考的外校样式、允许简化的范围 / External examples and formatting choices open to simplification | |
 | 用途和读者 / Purpose and reader | |
 | 题目、原始模板、评分表、篇幅限制 / Brief, template, rubric, length | |
-| 语言及偏好，是否允许第一人称 / Language, voice, first-person policy | |
-| 教师原评语及对应页段 / Exact feedback and location | |
+| 课程规定的语言、人称与术语 / Required language, grammatical person, and terminology | |
+| 教师或系统评语、所评版本及对应页段 / Instructor or system feedback, revision, and location | |
 | 分数及满分，评的是代码、报告还是项目 / Score, scale, and grading target | |
-| 最值得保留与最想改的一段，理由 / A passage to keep or revise, and why | |
+| 可供核对的段落、图表或测试记录 / Relevant passage, figure, table, or test record | |
 | 哪些事实有实验记录支持 / Which claims have supporting records | |
 | 只用于本次，或允许提炼匿名规则 / Current task only, or permission to distill anonymous guidance | |
 
-同题两稿最便于比较。可标为A、B，说明哪些条件相同，哪些不同。评分未知可留空。若只想借鉴文风，注明“仅作文风参考”。
+同题两稿可标为A、B，说明哪些条件相同，哪些不同。评分未知可留空。只有肯定评语时，可直接提供原话，注明有无对应的报告或记录。
 
-Two versions of the same assignment offer a useful comparison. Label them A and B, noting what changed and what stayed fixed. Leave unknown scores blank. Mark style-only examples as such.
+Label two drafts of the same assignment A and B, noting what changed and what stayed fixed. Leave unknown scores blank. If all you have is positive feedback, quote it and indicate whether the report or supporting records are available.
